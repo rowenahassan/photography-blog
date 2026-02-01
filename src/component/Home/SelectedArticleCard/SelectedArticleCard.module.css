@@ -1,0 +1,111 @@
+.card {
+  background-color: #161616;
+  border-radius: 24px;
+  border: 1px solid #262626;
+  margin-bottom: 32px;
+}
+.card:hover {
+  border-color: #ff69004d;
+}
+.image {
+  height: 288px;
+}
+.img {
+  transition: transform 0.7s ease-out;
+}
+
+.card:hover .img {
+  transform: scale(1.1);
+}
+
+.effect {
+  background-image: linear-gradient(
+    to top in oklab,
+    #00000080,
+    transparent,
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card:hover .effect {
+  opacity: 1;
+}
+.featured {
+  top: 16px;
+  right: 16px;
+}
+.featured span {
+  gap: 6px;
+  padding-inline: 12px;
+  padding-block: 6px;
+  background-image: linear-gradient(to right in oklab, #ff6900, #f0b100);
+  font-size: 12px;
+  line-height: 1.33333;
+}
+.cardInfo {
+  padding: 32px;
+  background-color: #161616;
+}
+.cardInfo span:first-child {
+  padding-inline: 12px;
+  background-color: #ff69001a;
+  color: #ff6900;
+  font-size: 12px;
+  line-height: 1.33333;
+  border: 1px solid #ff690033;
+}
+.cardInfo span:last-child {
+  color: #737373;
+}
+.title {
+  font-size: 24px;
+  line-height: 1.25;
+  transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card:hover .title {
+  color: #ff6900 !important;
+}
+.excerpt {
+  color: #a1a1a1;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+}
+.authorImg{
+    width: 48px;
+    height: 48px;
+    box-shadow: 0 0 0 2px #262626;
+}
+.badgeCircle{
+    left: -4px;
+    bottom: -4px;
+    width: 16px;
+    height: 16px;
+    background-color: #ff6900;
+    border: 2px solid #161616;
+}
+.date{
+    color: #737373;
+    font-size: 12px;
+    line-height: 1.33333;
+    margin-bottom: 0;
+}
+.readArticle{
+    color: #ff6900 !important;
+    transition: gap 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+.card:hover .readArticle{
+    gap: 12px !important;
+}
+@media screen and (min-width: 768px) {
+  .image {
+    height: 400px;
+  }
+  .cardInfo {
+    padding: 40px;
+  }
+  .title {
+    font-size: 30px;
+  }
+}

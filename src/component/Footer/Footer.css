@@ -1,0 +1,120 @@
+footer{
+    background-color: #0a0a0a;
+    color: #d4d4d4;
+    border-top: 1px solid #262626;
+}
+footer .container{
+    padding-block: 64px;
+}
+
+@media screen and (min-width : 992px) {
+    footer .container{
+        padding-inline: 32px;
+    }
+}
+.icon-logo{
+    width: 44px;
+    height: 44px;
+    background-image: linear-gradient(to bottom right in oklab,#ff6900,#f54a00);
+    border-radius: 12px;
+    box-shadow: rgba(249, 115, 22, 0.3) 0px 4px 20px;
+    transition: all 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+.column1:hover .icon-logo{
+    transform: scale(1.05);
+}
+.column1 span{
+    font-size: 20px;
+    line-height: 1.4;
+}
+footer .col p{
+    font-size: 14px;
+    line-height: 1.625;
+    color: #737373;
+}
+
+footer .col div a{
+    width: 40px;
+    height: 40px;
+    background-color: #161616;
+    border: 1px solid #262626;
+    border-radius: 12px;
+    color: #737373;
+    transition: all 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+footer .col div a:hover{
+    background-image: linear-gradient(to bottom right in oklab,#ff6900,#f54a00);
+    border-color: transparent;
+    color: white;
+    transform: scale(1.1);
+}
+footer .col h3{
+    font-size: 16px;
+}
+footer .col h3 span{
+    width: 32px;
+    height: 2px;
+    background-image: linear-gradient(to right in oklab,#ff6900,#f0b100);
+}
+footer .col li a{
+
+    color: #737373;
+    transition: color 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+footer .col li a:hover{
+    color: #ff6900;
+}
+footer .col li a svg{
+    width: 20px;
+    height: 20px;
+    margin-right: -20px;
+    color: #ff6900;
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+footer .col li a:hover svg{
+    opacity: 1;
+    margin-right: 0;
+}
+footer .col input{
+    padding-block: 12px;
+    background-color: #161616;
+    border: 1px solid #262626;
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+footer .col input::placeholder{
+    color: #525252;
+}
+footer .col input:focus{
+    outline-style: none;
+    box-shadow: 0 0 0 1px #ff6900;
+    border-color: #ff6900;
+}
+form div{
+    margin-bottom: 12px;
+}
+.footerBottom{
+    border-top: 1px solid #262626;
+}
+.footerBottom p{
+    color: #525252;
+}
+.footerBottom a{
+    color: #525252;
+    transition: color 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+.footerBottom a:hover{
+    color: #ff6900;
+}
+
+@media screen and (min-width: 768px) {
+    footer .col{
+        max-width: calc(50% - 24px);
+    }
+}
+@media screen and (min-width: 992px) {
+    footer .col{
+        max-width: calc(25% - 36px);
+    }
+}

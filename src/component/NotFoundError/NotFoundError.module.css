@@ -1,0 +1,139 @@
+.notFoundPage {
+  min-height: calc(100vh - 80px);
+  background-color: #0a0a0a;
+}
+.background {
+  background-image:
+    linear-gradient(#26262680 1px, #00000000 1px),
+    linear-gradient(90deg, #26262680 1px, #00000000 1px);
+  background-size: 60px 60px;
+}
+.animateTL {
+  top: 25%;
+  left: 25%;
+  width: 384px;
+  height: 384px;
+  background-color: #ff690033;
+  filter: blur(100px);
+  animation: float 8s ease-in-out 1s infinite normal none;
+}
+.animateBR {
+  bottom: 25%;
+  right: 25%;
+  width: 320px;
+  height: 320px;
+  background-color: #f0b1001a;
+  filter: blur(100px);
+  animation: float 6s ease-in-out 0s infinite normal none;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+.notFoundContent {
+  max-width: 512px;
+}
+.error404 {
+  font-size: 140px;
+  font-weight: 900;
+  color: transparent;
+  background-image: linear-gradient(
+    to right in oklab,
+    #ff6900,
+    #f0b100,
+    #ff6900
+  );
+  background-clip: text;
+  user-select: none;
+}
+.icon {
+  width: 112px;
+  height: 112px;
+  margin-bottom: 32px;
+}
+.bgIcon {
+  background-image: linear-gradient(
+    to bottom right in oklab,
+    #ff690033,
+    #f0b10033
+  );
+  border: 1px solid #ff69004d;
+}
+.animateBounce {
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  background-color: #ff6900;
+  animation-name: bounce;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+.animatePulse {
+  bottom: -4px;
+  left: -12px;
+  width: 16px;
+  height: 16px;
+  background-color: #f0b100;
+  animation-name: pulse;
+  animation-duration: 2s;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1);
+  animation-iteration-count: infinite;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+    transform: rotate(12deg) translateY(-25%);
+  }
+  50% {
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+    transform: rotate(12deg);
+  }
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+.excuseMe{
+    font-size: 24px;
+    line-height: 1.33333;
+}
+.message{
+    color: #a1a1a1;
+    margin-bottom: 32px;
+    font-size: 18px;
+    line-height: 1.55556;
+}
+.moreInfo{
+    padding-top: 32px;
+    border-top: 1px solid #262626;
+}
+.text73{
+    color: #737373;
+}
+.text52{
+    color: #525252;
+}
+.moreLink{
+    color: #ff6900;
+}
+.moreLink:hover{
+    color: #ff8904;
+    text-decoration-line: underline !important;
+}
+@media screen and (min-width: 768px) {
+  .error404 {
+    font-size: 180px;
+  }
+  .excuseMe{
+    font-size: 30px;
+    line-height: 1.2;
+}
+}
