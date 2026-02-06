@@ -14,7 +14,7 @@ import {
 import { FaFolderOpen, FaPenNib, FaUsers } from "react-icons/fa";
 import { MdKeyboardArrowLeft } from "react-icons/md";
 import SelectedArticleCard from "./SelectedArticleCard/SelectedArticleCard.jsx";
-import LatestArticleCard from "./latestArticleCard/latestArticleCard.jsx";
+import LatestArticleCard from "./LatestArticleCard/LatestArticleCard.jsx";
 
 export default function Home() {
   const featuredArticles = data.posts.filter((item) => item.featured);
